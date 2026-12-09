@@ -7,7 +7,8 @@ the archive contents before running `grade` in each assignment directory.
 
 ## Module 2: [Writing, Running, and Fixing Code](https://www.coursera.org/learn/writing-running-fixing-code/home/welcome)
 
-Assignments 00–10 and the Module 2 card projects:
+Batch-grades all Module 2 lab assignments (00–10) and card projects; no need
+to open each assignment individually:
 
 Upload `answers.zip` as the home archive before running this block.
 
@@ -28,7 +29,8 @@ done
 
 ## Module 3: [Pointers, Arrays, and Recursion](https://www.coursera.org/learn/pointers-arrays-recursion/home/welcome)
 
-Assignments 11–23 and the Module 3 deck/evaluation projects:
+Batch-grades all Module 3 lab assignments (11–23) and deck/evaluation projects;
+no need to open each assignment individually:
 
 Upload `answers.zip` as the home archive before running this block.
 
@@ -50,7 +52,8 @@ done
 
 ## Module 4: [Interacting with the System and Managing Memory](https://www.coursera.org/learn/interacting-system-managing-memory/home/welcome)
 
-Assignments 24–34 and the Module 4 poker projects:
+Batch-grades all Module 4 lab assignments (24–34) and poker projects; no need
+to open each assignment individually:
 
 Upload `answers.zip` as the home archive before running this block.
 
