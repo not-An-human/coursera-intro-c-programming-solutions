@@ -2,18 +2,16 @@
 
 [Coursera course](https://www.coursera.org/organizations/dypiu/specializations/c-programming)
 
-The course has four modules. The first module has no programming assignments;
-the commands below cover the three modules with programming work. Each module
-uses a refreshed `learn2prog` home archive. Upload/extract that module's archive
-before running its commands.
-
-From the terminal in the Coursera lab, commit and push the archive contents
-first, then run `grade` in each assignment directory. Run each module's block
-after uploading its corresponding home archive.
+The course has four modules. Module 1 has no programming assignments. For each
+of Modules 2–4, upload `answers.zip` as the Coursera lab's home archive, then
+run that module's commands in the lab terminal. The commands commit and push
+the archive contents before running `grade` in each assignment directory.
 
 ## Module 2
 
 Assignments 00–10 and the Module 2 card projects:
+
+Upload `answers.zip` as the home archive before running this block.
 
 ```bash
 cd ~/learn2prog
@@ -34,6 +32,8 @@ done
 
 Assignments 11–23 and the Module 3 deck/evaluation projects:
 
+Upload `answers.zip` as the home archive before running this block.
+
 ```bash
 cd ~/learn2prog
 git add -A
@@ -53,6 +53,8 @@ done
 ## Module 4
 
 Assignments 24–34 and the Module 4 poker projects:
+
+Upload `answers.zip` as the home archive before running this block.
 
 ```bash
 cd ~/learn2prog
