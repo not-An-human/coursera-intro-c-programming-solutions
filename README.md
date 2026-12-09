@@ -1,13 +1,11 @@
 # Introductory C Programming
 
-[Coursera course](https://www.coursera.org/organizations/dypiu/specializations/c-programming)
-
 The course has four modules. Module 1 has no programming assignments. For each
 of Modules 2–4, upload `answers.zip` as the Coursera lab's home archive, then
 run that module's commands in the lab terminal. The commands commit and push
 the archive contents before running `grade` in each assignment directory.
 
-## Module 2
+## Module 2: [Writing, Running, and Fixing Code](https://www.coursera.org/learn/writing-running-fixing-code/home/welcome)
 
 Assignments 00–10 and the Module 2 card projects:
 
@@ -28,7 +26,7 @@ do
 done
 ```
 
-## Module 3
+## Module 3: [Pointers, Arrays, and Recursion](https://www.coursera.org/learn/pointers-arrays-recursion/home/welcome)
 
 Assignments 11–23 and the Module 3 deck/evaluation projects:
 
@@ -50,7 +48,7 @@ do
 done
 ```
 
-## Module 4
+## Module 4: [Interacting with the System and Managing Memory](https://www.coursera.org/learn/interacting-system-managing-memory/home/welcome)
 
 Assignments 24–34 and the Module 4 poker projects:
 
